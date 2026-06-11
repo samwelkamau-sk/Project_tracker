@@ -1,0 +1,45 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Frank Mwangi",
+            "role": "Lead Architect"
+        },
+        {
+            "id": 2,
+            "name": "Alice Smith",
+            "role": "Data Engineer"
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "Reclaim AI System Integration",
+            "user_id": 1,
+            "tasks": [
+                {
+                    "id": 1,
+                    "title": "Configure DynamoDB Cloud Architecture Tables",
+                    "is_completed": true
+                },
+                {
+                    "id": 2,
+                    "title": "Write Lambda Edge Router Authentication Logic",
+                    "is_completed": false
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Cloud Data Warehouse Migration",
+            "user_id": 2,
+            "tasks": [
+                {
+                    "id": 3,
+                    "title": "Establish Snowflake Pipeline ETL Schema",
+                    "is_completed": false
+                }
+            ]
+        }
+    ]
+}
