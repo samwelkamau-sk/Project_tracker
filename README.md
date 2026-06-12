@@ -32,8 +32,17 @@ python cli.py update-user --user-id 2 --name "Alice Jones"
 ## Delete
 python cli.py delete-user --user-id 1
 
-# 3. Add Project for User 1
+# 4. Add Project for User 1
 python cli.py add-project --title "Alpha Engine" --user-id 1
+
+#Add task
+python cli.py add-task --project-id 1 --title "Initialize Repository"
+
+#Deleting a project
+python cli.py delete-project --project-id 1
+
+
+
 
 ```
 # Warning
