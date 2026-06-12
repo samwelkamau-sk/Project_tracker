@@ -12,5 +12,5 @@ class Task:
         return {"id": self.id, "title": self.title, "is_completed": self.is_completed}
 
     def __repr__(self) -> str:
-        status = "✅ Done" if self.is_completed else "⏳ Pending"
+        status = "Done" if self.is_completed else "Pending"
         return f"Task [{self.id}]: {self.title} ({status})"

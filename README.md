@@ -31,6 +31,10 @@ python cli.py update-user --user-id 2 --name "Alice Jones"
 
 ## Delete
 python cli.py delete-user --user-id 1
+
+# 3. Add Project for User 1
+python cli.py add-project --title "Alpha Engine" --user-id 1
+
 ```
 # Warning
 Duplicates with matching titles under the same name are auto-rejected.
