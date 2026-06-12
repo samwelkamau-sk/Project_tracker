@@ -19,7 +19,7 @@ pip install -r requirements.txt
 
 ## Sample usage
 ##Create
-python cli.py add-user --name "Frank Mwangi" --role "Lead Architect"
+python cli.py add-user --name "Francis Kimani" --role "Lead Architect"
 python cli.py add-user --name "Alice Smith" --role "Data Engineer"
 
 ##  Read
